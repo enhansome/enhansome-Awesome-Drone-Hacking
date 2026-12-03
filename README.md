@@ -101,7 +101,7 @@ and flight control to hardware, firmware, and communication protocols.
 
 ## 🔬 Drone Hacking Labs, CTFs & Workshops
 
-* [Damn Vulnerable Drone (DVD)](https://github.com/nicholasaleks/Damn-Vulnerable-Drone) ⭐ 873 | 🐛 2 | 🌐 JavaScript | 📅 2026-09-29 - Docker-based virtual drone hacking simulator.
+* [Damn Vulnerable Drone (DVD)](https://github.com/nicholasaleks/Damn-Vulnerable-Drone) ⭐ 874 | 🐛 2 | 🌐 JavaScript | 📅 2026-09-29 - Docker-based virtual drone hacking simulator.
 * [Hack Our Drone Workshop](https://dronewolf.darkwolf.io/workshop) - Dark Wolf Hack Our Drone Workshop.
 * [Drone Wars, BloomCon](https://www.commonwealthu.edu/offices-directory/mathematics-computer-science-and-digital-forensics/drone-wars-competition) - Collegiate arena where teams hijack Wi‑Fi drones and race them through obstacles.
 * [Hack The Drone](http://hackthedrone.org/eng/index.php) - International Drone Hacking Competition, Korea Drone Security Association.
@@ -130,13 +130,13 @@ and flight control to hardware, firmware, and communication protocols.
 
 ### Fuzzing & Analysis Tools
 
-* [American Fuzzy Lop plus plus](https://github.com/AFLplusplus/AFLplusplus) ⭐ 6,921 | 🐛 24 | 🌐 C | 📅 2026-11-27 - AFL with community patches, qemu 5.1 upgrade, collision-free coverage, enhanced laf-intel & redqueen, AFLfast++ power schedules, MOpt mutators, unicorn\_mode, and a lot more!
+* [American Fuzzy Lop plus plus](https://github.com/AFLplusplus/AFLplusplus) ⭐ 6,922 | 🐛 24 | 🌐 C | 📅 2026-12-02 - AFL with community patches, qemu 5.1 upgrade, collision-free coverage, enhanced laf-intel & redqueen, AFLfast++ power schedules, MOpt mutators, unicorn\_mode, and a lot more!
 * [Avatar² Framework](https://github.com/avatartwo/avatar2) ⭐ 586 | 🐛 27 | 🌐 Python | 📅 2025-03-31 - Fuzzware is a project for automated, self-configuring fuzzing of firmware images.
 * [Fuzzware](https://github.com/fuzzware-fuzzer/fuzzware) ⭐ 395 | 🐛 15 | 🌐 Python | 📅 2026-06-27 - The target orchestration framework with focus on dynamic analysis of embedded devices' firmware.
 
 ## Emulators
 
-* [Renode](https://github.com/renode/renode) ⭐ 3,215 | 🐛 474 | 🌐 RobotFramework | 📅 2026-12-01 - Antmicro's open source simulation and virtual development framework for complex embedded systems. Supports many [STM32](https://github.com/renode/renode/blob/master/platforms/cpus/stm32f4.repl) ⭐ 3,215 | 🐛 474 | 🌐 RobotFramework | 📅 2026-12-01 series chips.
+* [Renode](https://github.com/renode/renode) ⭐ 3,222 | 🐛 474 | 🌐 RobotFramework | 📅 2026-12-02 - Antmicro's open source simulation and virtual development framework for complex embedded systems. Supports many [STM32](https://github.com/renode/renode/blob/master/platforms/cpus/stm32f4.repl) ⭐ 3,222 | 🐛 474 | 🌐 RobotFramework | 📅 2026-12-02 series chips.
 * [QEMU](https://www.qemu.org/) - A generic and open source machine emulator and virtualizer.
 
 ### Common RTOS
@@ -187,14 +187,14 @@ and flight control to hardware, firmware, and communication protocols.
 
 ## Misc RF Tools
 
-* [HackRF One](https://github.com/greatscottgadgets/hackrf) ⭐ 8,286 | 🐛 87 | 🌐 C | 📅 2026-11-30 - Software Defined Radio peripheral capable of transmission or reception of radio signals from 1 MHz to 6 GHz (half-duplex).
-* [GNURadio](https://github.com/gnuradio/gnuradio) ⭐ 6,390 | 🐛 610 | 🌐 C++ | 📅 2026-11-26 - Free and Open Software Radio Ecosystem.
-* [SDRangel](https://github.com/f4exb/sdrangel) ⭐ 4,196 | 🐛 123 | 🌐 C++ | 📅 2026-12-01 - Open-source Qt5 / OpenGL 3.0+ SDR and signal analyzer frontend to various hardware.
-* [GQRX](https://github.com/gqrx-sdr/gqrx) ⭐ 3,727 | 🐛 300 | 🌐 C++ | 📅 2026-11-23 - Software defined radio receiver powered by GNU Radio and Qt.
+* [HackRF One](https://github.com/greatscottgadgets/hackrf) ⭐ 8,289 | 🐛 87 | 🌐 C | 📅 2026-11-30 - Software Defined Radio peripheral capable of transmission or reception of radio signals from 1 MHz to 6 GHz (half-duplex).
+* [GNURadio](https://github.com/gnuradio/gnuradio) ⭐ 6,396 | 🐛 613 | 🌐 C++ | 📅 2026-11-26 - Free and Open Software Radio Ecosystem.
+* [SDRangel](https://github.com/f4exb/sdrangel) ⭐ 4,199 | 🐛 104 | 🌐 C++ | 📅 2026-12-02 - Open-source Qt5 / OpenGL 3.0+ SDR and signal analyzer frontend to various hardware.
+* [GQRX](https://github.com/gqrx-sdr/gqrx) ⭐ 3,728 | 🐛 300 | 🌐 C++ | 📅 2026-11-23 - Software defined radio receiver powered by GNU Radio and Qt.
 * [SigDigger](https://github.com/BatchDrake/SigDigger) ⭐ 2,955 | 🐛 75 | 🌐 C++ | 📅 2026-02-11 - Free digital signal analyzer.
 * [UberTooth One](https://github.com/greatscottgadgets/ubertooth) ⭐ 2,160 | 🐛 53 | 🌐 C | 📅 2026-11-05 - Open source 2.4 GHz wireless development platform suitable for Bluetooth experimentation.
-* [Killerbee](https://github.com/riverloopsec/killerbee) ⭐ 853 | 🐛 34 | 🌐 C | 📅 2023-09-12 - Framework for Testing & Auditing ZigBee and IEEE 802.15.4 Networks.
-* [zigdiggity](https://github.com/BishopFox/zigdiggity) ⭐ 298 | 🐛 7 | 🌐 Python | 📅 2021-09-13 - A ZigBee hacking toolkit by Bishop Fox.
+* [Killerbee](https://github.com/riverloopsec/killerbee) ⭐ 852 | 🐛 34 | 🌐 C | 📅 2023-09-12 - Framework for Testing & Auditing ZigBee and IEEE 802.15.4 Networks.
+* [zigdiggity](https://github.com/BishopFox/zigdiggity) ⭐ 297 | 🐛 7 | 🌐 Python | 📅 2021-09-13 - A ZigBee hacking toolkit by Bishop Fox.
 * [SDR# (SDRSharp)](https://airspy.com/download/) - Airspy is a popular, affordable SDR (software defined radio.
 * [Bluefruit LE Sniffer](https://www.adafruit.com/product/2269) - Easy to use Bluetooth Low Energy sniffer.
 * [DragonOS](https://cemaxecuter.com/) - Ubuntu-based SDR distribution with preinstalled cellular tools.
@@ -219,8 +219,8 @@ and flight control to hardware, firmware, and communication protocols.
 
 ### Wi-Fi Detection & Infiltration Tools
 
-* [Bettercap](https://github.com/bettercap/bettercap) ⭐ 20,388 | 🐛 38 | 🌐 Go | 📅 2026-11-25 - MITM framework to hijack drone app traffic.
-* [WifiPhisher](https://github.com/wifiphisher/wifiphisher) ⭐ 15,022 | 🐛 354 | 🌐 Python | 📅 2026-05-22 - Automated Evil Twin to phish Drone app creds.
+* [Bettercap](https://github.com/bettercap/bettercap) ⭐ 20,393 | 🐛 38 | 🌐 Go | 📅 2026-11-25 - MITM framework to hijack drone app traffic.
+* [WifiPhisher](https://github.com/wifiphisher/wifiphisher) ⭐ 15,028 | 🐛 354 | 🌐 Python | 📅 2026-05-22 - Automated Evil Twin to phish Drone app creds.
 * [Hack-a-drone](https://github.com/Ordina-JTech/hack-a-drone?tab=readme-ov-file) ⭐ 21 | 🐛 1 | 🌐 Java | 📅 2018-02-06 - A Java-based project allowing control of Wi‑Fi drones (e.g. Cheerson CX‑10) via app or keyboard, demonstrating remote command capabilities.
 * [Aircrack-ng](https://aircrack-ng.org) - Deauth and WPA cracking toolkit.
 * [DangerDrone](https://resources.bishopfox.com/resources/tools/drones-penetration-testers/attack-tools/) - A DIY penetration testing quadcopter platform announced at Black Hat 2016.
@@ -228,7 +228,7 @@ and flight control to hardware, firmware, and communication protocols.
 
 ### Common Wi-Fi Protocols & Equipment
 
-* [WFB-ng](https://github.com/svpcom/wfb-ng) ⭐ 1,586 | 🐛 23 | 🌐 Python | 📅 2026-11-16 - Low‑latency UDP Wi‑Fi broadcast for FPV drones.
+* [WFB-ng](https://github.com/svpcom/wfb-ng) ⭐ 1,587 | 🐛 23 | 🌐 Python | 📅 2026-11-16 - Low‑latency UDP Wi‑Fi broadcast for FPV drones.
 * [OpenIPC](https://openipc.org/) - Open firmware turning IP cameras into low‑cost FPV links.
 * [RubyFPV](https://rubyfpv.com/) - Cross‑platform digital FPV stack for Wi‑Fi dongles.
 * [RunCam WifiLink](https://shop.runcam.com/runcam-wifilink-based-on-openipc/) - 5.8 GHz Wi‑Fi FPV adapter with open protocol docs.
@@ -237,7 +237,7 @@ and flight control to hardware, firmware, and communication protocols.
 
 ### Video Detection & Eavesdropping
 
-* [RX5808 Pro Diversity](https://github.com/sheaivey/rx5808-pro-diversity) ⭐ 761 | 🐛 43 | 🌐 C++ | 📅 2024-02-21 - DIY 5.8 GHz FPV video receiver station with antenna diversity.
+* [RX5808 Pro Diversity](https://github.com/sheaivey/rx5808-pro-diversity) ⭐ 762 | 🐛 43 | 🌐 C++ | 📅 2024-02-21 - DIY 5.8 GHz FPV video receiver station with antenna diversity.
 * [TVSharp](https://github.com/linuxuser2064/TVSharper) ⚠️ Archived - An analog TV decoder for the RTL-SDR (but sharper).
 * [FPV DETECTION](https://github.com/Payalo64/FPV_DETECTED_1.2_5.8GHZ) ⭐ 7 | 🐛 0 | 🌐 C++ | 📅 2025-02-25 - Raspberry Pi Pico-based FPV Detection Tool with 1.6 km range.
 * [Meshtastic Detection Node (Drone Detection)](https://www.tindie.com/products/thewolfblitz7/fpv-meshtastic-detection-node-drone-detection/) - Mesh nodes designed to detect, and alert presence of 5.8GHz FPV analog video transmissions. They alert via Meshtastic and Serial USB.
@@ -250,8 +250,8 @@ and flight control to hardware, firmware, and communication protocols.
 
 ### Cellular Analysis & Tampering Tools
 
-* [LTE Sniffer](https://github.com/SysSec-KAIST/LTESniffer) ⭐ 2,258 | 🐛 26 | 🌐 C++ | 📅 2024-10-23 - Open-source LTE downlink/uplink eavesdropper.
-* [QCSuper](https://github.com/P1sec/QCSuper) ⭐ 1,684 | 🐛 120 | 🌐 Python | 📅 2026-10-20 - Capture 2G-4G traffic using Qualcomm phones.
+* [LTE Sniffer](https://github.com/SysSec-KAIST/LTESniffer) ⭐ 2,259 | 🐛 26 | 🌐 C++ | 📅 2024-10-23 - Open-source LTE downlink/uplink eavesdropper.
+* [QCSuper](https://github.com/P1sec/QCSuper) ⭐ 1,687 | 🐛 120 | 🌐 Python | 📅 2026-10-20 - Capture 2G-4G traffic using Qualcomm phones.
 * [gr-gsm](https://github.com/ptrkrysik/gr-gsm) ⭐ 1,519 | 🐛 1 | 🌐 C++ | 📅 2026-11-13 - GSM analysis with GNU Radio.
 * [LTE-Cell-Scanner](https://github.com/Evrytania/LTE-Cell-Scanner) ⭐ 678 | 🐛 33 | 🌐 C++ | 📅 2019-02-26 - LTE cell detection and analysis.
 * [FALCON LTE](https://github.com/falkenber9/falcon) ⭐ 370 | 🐛 16 | 🌐 C++ | 📅 2023-10-13 - Fast Analysis of LTE Control Channels for real-time analysis.
@@ -272,9 +272,9 @@ and flight control to hardware, firmware, and communication protocols.
 
 ## 🤖 Protocols & Middleware Tools
 
-* [MAVLink](https://github.com/mavlink/mavlink) ⭐ 2,483 | 🐛 107 | 🌐 Python | 📅 2026-11-30 - Marshalling / communication library for drones.
-* [MAVROS](https://github.com/mavlink/mavros) ⭐ 1,261 | 🐛 19 | 🌐 C++ | 📅 2026-12-01 - MAVLink to ROS gateway with proxy for Ground Control Station.
-* [MAVSDK](https://github.com/mavlink/MAVSDK) ⭐ 968 | 🐛 23 | 🌐 C++ | 📅 2026-12-01 - API and library for MAVLink compatible systems written in C++17.
+* [MAVLink](https://github.com/mavlink/mavlink) ⭐ 2,484 | 🐛 108 | 🌐 Python | 📅 2026-12-02 - Marshalling / communication library for drones.
+* [MAVROS](https://github.com/mavlink/mavros) ⭐ 1,262 | 🐛 19 | 🌐 C++ | 📅 2026-12-02 - MAVLink to ROS gateway with proxy for Ground Control Station.
+* [MAVSDK](https://github.com/mavlink/MAVSDK) ⭐ 969 | 🐛 16 | 🌐 C++ | 📅 2026-12-01 - API and library for MAVLink compatible systems written in C++17.
 * [MAVLink Router](https://github.com/mavlink-router/mavlink-router) ⭐ 627 | 🐛 91 | 🌐 C++ | 📅 2026-10-23 - Route mavlink packets between endpoints.
 * [ROS](https://www.ros.org/) - Open Source Robot Operation System (ROS).
 
@@ -286,18 +286,18 @@ and flight control to hardware, firmware, and communication protocols.
 
 ## 💽 Autopilot Firmware
 
-* [Betaflight](https://github.com/betaflight/betaflight) ⭐ 11,851 | 🐛 221 | 🌐 C | 📅 2026-12-01 - Open Source Flight Controller Firmware for FPV Drones.
-* [iNav](https://github.com/iNavFlight/inav) ⭐ 4,318 | 🐛 489 | 🌐 C | 📅 2026-11-29 - Navigation-enabled flight control software.
+* [Betaflight](https://github.com/betaflight/betaflight) ⭐ 11,858 | 🐛 225 | 🌐 C | 📅 2026-12-02 - Open Source Flight Controller Firmware for FPV Drones.
+* [iNav](https://github.com/iNavFlight/inav) ⭐ 4,318 | 🐛 491 | 🌐 C | 📅 2026-12-02 - Navigation-enabled flight control software.
 * [ArduPilot](https://ardupilot.org/) - Trusted, versatile, and open source autopilot system supporting many vehicle types.
 * [PX4](https://px4.io/) - Open Source Autopilot fro Drone Developers.
 
 ### Firmware Analysis
 
-* [Ghidra](https://github.com/NationalSecurityAgency/ghidra) ⭐ 101,884 | 🐛 2,219 | 🌐 Java | 📅 2026-12-01 - Software Reverse Engineering suite; handles arbitrary binaries, if you provide CPU architecture and endianness of the binary.
-* [Radare2](https://github.com/radareorg/radare2) ⭐ 25,551 | 🐛 800 | 🌐 C | 📅 2026-12-01 - Software Reverse Engineering framework, also handles popular formats and arbitrary binaries, has an extensive command line toolset.
-* [Binwalk](https://github.com/ReFirmLabs/binwalk) ⭐ 14,757 | 🐛 103 | 🌐 Rust | 📅 2026-08-11 - Searches a binary for "interesting" stuff, as well as extracts arbitrary files.
-* [emba](https://github.com/e-m-b-a/emba) ⭐ 3,790 | 🐛 16 | 🌐 Shell | 📅 2026-12-01 - Analyze Linux-based firmware of embedded devices.
-* [cwe\_checker](https://github.com/fkie-cad/cwe_checker) ⭐ 1,366 | 🐛 33 | 🌐 Rust | 📅 2026-09-28 - Finds vulnerable patterns in binary executables - ELF support for x86, ARM, and MIPS, experimental bare-metal support.
+* [Ghidra](https://github.com/NationalSecurityAgency/ghidra) ⭐ 101,982 | 🐛 2,224 | 🌐 Java | 📅 2026-12-02 - Software Reverse Engineering suite; handles arbitrary binaries, if you provide CPU architecture and endianness of the binary.
+* [Radare2](https://github.com/radareorg/radare2) ⭐ 25,562 | 🐛 817 | 🌐 C | 📅 2026-12-03 - Software Reverse Engineering framework, also handles popular formats and arbitrary binaries, has an extensive command line toolset.
+* [Binwalk](https://github.com/ReFirmLabs/binwalk) ⭐ 14,762 | 🐛 103 | 🌐 Rust | 📅 2026-08-11 - Searches a binary for "interesting" stuff, as well as extracts arbitrary files.
+* [emba](https://github.com/e-m-b-a/emba) ⭐ 3,794 | 🐛 16 | 🌐 Shell | 📅 2026-12-01 - Analyze Linux-based firmware of embedded devices.
+* [cwe\_checker](https://github.com/fkie-cad/cwe_checker) ⭐ 1,367 | 🐛 33 | 🌐 Rust | 📅 2026-09-28 - Finds vulnerable patterns in binary executables - ELF support for x86, ARM, and MIPS, experimental bare-metal support.
 * [JTAGenum](https://github.com/cyphunk/JTAGenum) ⭐ 805 | 🐛 14 | 🌐 C++ | 📅 2023-10-30 - Add JTAG capabilities to an Arduino.
 * [Firmware Slap](https://github.com/ChrisTheCoolHut/Firmware_Slap) ⭐ 477 | 🐛 9 | 🌐 Python | 📅 2020-09-17 - Discovering vulnerabilities in firmware through concolic analysis and function clustering.
 * [Trommel](https://github.com/CERTCC/trommel) ⚠️ Archived - Searches extracted firmware images for interesting files and information.
@@ -307,8 +307,8 @@ and flight control to hardware, firmware, and communication protocols.
 
 ### Firmware Extraction
 
-* [DJI Firmware Tools](https://github.com/o-gs/dji-firmware-tools) ⭐ 2,319 | 🐛 285 | 🌐 C | 📅 2026-11-29 - Utilities to extract, modify, and rebuild DJI drone firmware modules—including calibration, parameter editing, and repackaging for analysis.
-* [flashrom](https://github.com/flashrom/flashrom) ⭐ 1,204 | 🐛 80 | 🌐 C | 📅 2026-12-01 - Tool for detecting, reading, writing, verifying and erasing flash chips.
+* [DJI Firmware Tools](https://github.com/o-gs/dji-firmware-tools) ⭐ 2,324 | 🐛 285 | 🌐 C | 📅 2026-11-29 - Utilities to extract, modify, and rebuild DJI drone firmware modules—including calibration, parameter editing, and repackaging for analysis.
+* [flashrom](https://github.com/flashrom/flashrom) ⭐ 1,205 | 🐛 80 | 🌐 C | 📅 2026-12-01 - Tool for detecting, reading, writing, verifying and erasing flash chips.
 * [Firmware Mod Kit](https://github.com/rampageX/firmware-mod-kit) ⭐ 1,007 | 🐛 62 | 🌐 C | 📅 2026-02-17 - Extraction tools for several container formats.
 * [Cotopaxi](https://github.com/Samsung/cotopaxi) ⭐ 364 | 🐛 1 | 🌐 Python | 📅 2024-05-31 - Set of tools for security testing of Internet of Things devices using specific network IoT protocols.
 * [dumpflash](https://github.com/ohjeongwook/dumpflash) ⭐ 320 | 🐛 21 | 🌐 Python | 📅 2022-03-17 - Low-level NAND Flash dump and parsing utility.
@@ -334,28 +334,28 @@ and flight control to hardware, firmware, and communication protocols.
 
 ## 🛫 Ground Control Stations
 
-* [QGround Control](https://github.com/mavlink/qgroundcontrol) ⭐ 5,148 | 🐛 503 | 🌐 C++ | 📅 2026-12-01 - Cross-platform ground control station for drones.
-* [MAVProxy](https://github.com/ArduPilot/MAVProxy) ⭐ 603 | 🐛 278 | 🌐 Python | 📅 2026-12-01 - CLI-based GCS Software.
+* [QGround Control](https://github.com/mavlink/qgroundcontrol) ⭐ 5,151 | 🐛 503 | 🌐 C++ | 📅 2026-12-02 - Cross-platform ground control station for drones.
+* [MAVProxy](https://github.com/ArduPilot/MAVProxy) ⭐ 603 | 🐛 277 | 🌐 Python | 📅 2026-12-02 - CLI-based GCS Software.
 * [Mission Planner](https://ardupilot.org/planner/) - Windows-based GCS Software.
 
 ## 📱 Mobile GCS Apps
 
-* [Apktool](https://github.com/iBotPeaches/Apktool) ⭐ 27,439 | 🐛 78 | 🌐 Java | 📅 2026-12-01 - A tool for reverse engineering Android apk files.
-* [MobSF](https://github.com/MobSF/Mobile-Security-Framework-MobSF) ⭐ 22,406 | 🐛 7 | 🌐 Python | 📅 2026-11-25 - Automated, all in one mobile application hacking.
-* [Dex2Jar](https://github.com/pxb1988/dex2jar) ⭐ 13,156 | 🐛 378 | 🌐 Java | 📅 2024-07-21 - Tools to work with android .dex and java .class files.
-* [Androguard](https://github.com/androguard/androguard) ⭐ 6,470 | 🐛 5 | 🌐 Python | 📅 2026-10-25 - Reverse engineering and pentesting for Android applications.
+* [Apktool](https://github.com/iBotPeaches/Apktool) ⭐ 27,455 | 🐛 78 | 🌐 Java | 📅 2026-12-01 - A tool for reverse engineering Android apk files.
+* [MobSF](https://github.com/MobSF/Mobile-Security-Framework-MobSF) ⭐ 22,412 | 🐛 7 | 🌐 Python | 📅 2026-12-02 - Automated, all in one mobile application hacking.
+* [Dex2Jar](https://github.com/pxb1988/dex2jar) ⭐ 13,157 | 🐛 378 | 🌐 Java | 📅 2024-07-21 - Tools to work with android .dex and java .class files.
+* [Androguard](https://github.com/androguard/androguard) ⭐ 6,474 | 🐛 5 | 🌐 Python | 📅 2026-10-25 - Reverse engineering and pentesting for Android applications.
 * [ADB Toolkit](https://github.com/ASHWIN990/ADB-Toolkit) ⭐ 2,058 | 🐛 25 | 🌐 Shell | 📅 2024-08-18 - ADB-Toolkit V2 for easy ADB tricks with many perks in all one.
 * [Enjarify](https://github.com/Storyyeller/enjarify) ⭐ 952 | 🐛 8 | 🌐 Python | 📅 2021-11-07 - Tool for translating Dalvik bytecode to equivalent Java bytecode. This allows Java analysis tools to analyze Android applications.
 
 ## 🧠 Artifical Intelligence Libraries
 
-* [OpenCV](https://github.com/opencv/opencv) ⭐ 91,798 | 🐛 3,003 | 🌐 C++ | 📅 2026-12-01 - Open Source Computer Vision Library.
+* [OpenCV](https://github.com/opencv/opencv) ⭐ 91,817 | 🐛 2,993 | 🌐 C++ | 📅 2026-12-02 - Open Source Computer Vision Library.
 
 ## 🏢 Vendor-Specific Research
 
 ### DJI
 
-* [Drone-ID Receiver for DJI OcuSync 2.0](https://github.com/RUB-SysSec/DroneSecurity) ⭐ 1,337 | 🐛 21 | 🌐 Python | 📅 2023-03-10
+* [Drone-ID Receiver for DJI OcuSync 2.0](https://github.com/RUB-SysSec/DroneSecurity) ⭐ 1,339 | 🐛 21 | 🌐 Python | 📅 2023-03-10
 * [DJI Drone ID](https://github.com/proto17/dji_droneid) ⭐ 555 | 🐛 35 | 🌐 MATLAB | 📅 2024-05-27 - An SDR-based decoder that demodulates proprietary DJI DroneID RF bursts and allows creation of arbitrary DroneID frames using MATLAB/Octave scripts.
 * [deejaeye-Modder](https://github.com/Bin4ry/deejayeye-modder) ⭐ 407 | 🐛 42 | 🌐 Smali | 📅 2021-12-09 - DJI Drone Firmware Modding Tool.
 * [DroneXtract](https://github.com/ANG13T/DroneXtract) ⭐ 372 | 🐛 6 | 🌐 Go | 📅 2023-07-19 - Digital forensics suite for DJI drones.
@@ -390,21 +390,21 @@ and flight control to hardware, firmware, and communication protocols.
 
 ## 🔍 OSINT & Intelligence
 
-* [DJI Hardware Schematics](https://github.com/o-gs/dji-hardware-schematics) ⭐ 257 | 🐛 4 | 📅 2021-05-08 - Community-shared KiCad schematics and PCBs for various DJI drone boards, though may contain errors and lack warranty.
+* [DJI Hardware Schematics](https://github.com/o-gs/dji-hardware-schematics) ⭐ 258 | 🐛 4 | 📅 2021-05-08 - Community-shared KiCad schematics and PCBs for various DJI drone boards, though may contain errors and lack warranty.
 * [DJI Packet Dumps](https://github.com/o-gs/dji-packet-dumps) ⭐ 39 | 🐛 3 | 📅 2018-01-05 - Collections of DJI hardware communication logs in PCAP format, useful for protocol analysis in Wireshark.
 * [The Drone Database](https://drones.cnas.org/drones/) - Detailed information on drones from around the world. Perfect for research, analysis, and staying informed about global drone capabilities.
 
 ## 💥 Exploits, CVEs & Vulnerabilities
 
 * [Robot Vulnerability Database](https://github.com/aliasrobotics/RVD) ⭐ 247 | 🐛 227 | 🌐 Python | 📅 2026-07-14 - An open archive tracking robot/ROS vulnerabilities with RVSS scoring, curated by Alias Robotics.
-* [Infected Drones](https://github.com/nicholasaleks/infected-drones) ⭐ 28 | 🐛 0 | 🌐 Python | 📅 2026-09-11 - A collection of vulnerabilities & exploits against modern GCS
+* [Infected Drones](https://github.com/nicholasaleks/infected-drones) ⭐ 29 | 🐛 0 | 🌐 Python | 📅 2026-09-11 - A collection of vulnerabilities & exploits against modern GCS
 * [Exploit Database](https://www.exploit-db.com/) - A large, public, CVE‑compliant repo of exploits and proof‑of‑concept code for penetration testers and researchers.
 
 ## 📣 Vulnerability Disclosure Programs
 
-* [PX4](https://github.com/PX4/PX4-Autopilot/blob/main/SECURITY.md) ⭐ 13,120 | 🐛 520 | 🌐 C++ | 📅 2026-12-01 - PX4 Security Policy.
-* [QGround Control](https://github.com/mavlink/qgroundcontrol/security) ⭐ 5,148 | 🐛 503 | 🌐 C++ | 📅 2026-12-01 - QGround Control Vulnerability Disclosure.
-* [ArduPilot](https://github.com/ArduPilot/MethodicConfigurator/security) ⭐ 175 | 🐛 37 | 🌐 Python | 📅 2026-12-01 - ArduPilot Vulnerability Disclosure.
+* [PX4](https://github.com/PX4/PX4-Autopilot/blob/main/SECURITY.md) ⭐ 13,126 | 🐛 514 | 🌐 C++ | 📅 2026-12-02 - PX4 Security Policy.
+* [QGround Control](https://github.com/mavlink/qgroundcontrol/security) ⭐ 5,151 | 🐛 503 | 🌐 C++ | 📅 2026-12-02 - QGround Control Vulnerability Disclosure.
+* [ArduPilot](https://github.com/ArduPilot/MethodicConfigurator/security) ⭐ 175 | 🐛 35 | 🌐 Python | 📅 2026-12-02 - ArduPilot Vulnerability Disclosure.
 * [DJI](https://security.dji.com) - Official DJI program offering $50–$30 k rewards.
 * [Parrot](https://www.parrot.com/en/newsroom/parrot-launches-its-bug-bounty-partnership-yeswehack) - Parrot runs a phased YesWeHack bug bounty program.
 * [Autel Robotics](https://www.autelrobotics.com/protocol/) - Autel Robotics Vulnerability Disclosure.
@@ -447,4 +447,4 @@ This repository is for educational and research purposes only. Users are respons
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._
